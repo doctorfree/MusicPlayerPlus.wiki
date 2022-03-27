@@ -1,10 +1,3 @@
----
-title: MPCAVA
-section: 1
-header: User Manual
-footer: mpcava 2.0.1
-date: December 05, 2021
----
 # NAME
 mpcava - Launch an MPD music player client and cava spectrum visualizer
 

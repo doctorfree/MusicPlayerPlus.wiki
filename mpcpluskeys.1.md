@@ -1,10 +1,3 @@
----
-title: MPCPLUSKEYS
-section: 1
-header: User Manual
-footer: mpcpluskeys 0.10
-date: March 24, 2022
----
 # NAME
 **mpcpluskeys** - mpcplus key bindings and usage
 

@@ -1,10 +1,3 @@
----
-title: MPCPLUS
-section: 1
-header: User Manual
-footer: mpcplus 0.10
-date: March 24, 2022
----
 # NAME
 **mpcplus** - An ncurses Music Player Daemon (MPD) client
 
