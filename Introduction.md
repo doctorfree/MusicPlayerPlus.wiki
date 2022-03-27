@@ -189,58 +189,199 @@ To test the mpcplus lyrics fetchers:
 
 `mpcplus --test-lyrics-fetchers`
 
+### KEYS - MOVEMENT
 
-### Different views
+-   `[ Up k ]` - Move cursor up
+-   `[ Down j ]` - Move cursor down
+-   `[ [ ]` - Move cursor up one album
+-   `[ ] ]` - Move cursor down one album
+-   `[ { ]` - Move cursor up one artist
+-   `[ } ]` - Move cursor down one artist
+-   `[ Page Up ]` - Page up
+-   `[ Page Down ]` - Page down
+-   `[ Home ]` - Home
+-   `[ End ]` - End
+-   `[ Tab ]` - Switch to next screen in sequence
+-   `[ Shift-Tab ]` - Switch to previous screen
+-   `[ F1 ]` - Show help
+-   `[ 1 ]` - Show playlist
+-   `[ 2 ]` - Show browser
+-   `[ 3 ]` - Show search engine
+-   `[ 4 ]` - Show media library
+-   `[ 5 ]` - Show playlist editor
+-   `[ 6 ]` - Show tag editor
+-   `[ 7 ]` - Show outputs
+-   `[ 8 ]` - Show music visualizer
+-   `[ = ]` - Show clock
+-   `[ @ ]` - Show server info
 
-Partial list of views within mpcplus:
-*{{ic|1}} - Current playlist
-*{{ic|2}} - Filesystem browser
-*{{ic|3}} - DB search
-*{{ic|4}} - Library
-*{{ic|5}} - Playlist editor
-*{{ic|6}} - Tag editor (very powerful!)
-*{{ic|7}} - Output selector
-*{{ic|1==}} - Clock
-*{{ic|F1}} - Help
+### KEYS - GLOBAL
 
-### Other UI keys
+-   `[ s ]` - Stop
+-   `[ p ]` - Pause
+-   `[ > ]` - Next track
+-   `[ < ]` - Previous track
+-   `[ Ctrl-H Backspace ]` - Replay playing song
+-   `[ f ]` - Seek forward in playing song
+-   `[ b ]` - Seek backward in playing song
+-   `[ - Left ]` - Decrease volume by 2%
+-   `[ Right + ]` - Increase volume by 2%
+-   `[ t ]` - Toggle space mode (select/add)
+-   `[ T ]` - Toggle add mode (add or remove/always add)
+-   `[ | ]` - Toggle mouse support
+-   `[ v ]` - Reverse selection
+-   `[ V ]` - Remove selection
+-   `[ B ]` - Select songs of album around the cursor
+-   `[ a ]` - Add selected items to playlist
+-   ``[ ` ]`` - Add random items to playlist
+-   `[ r ]` - Toggle repeat mode
+-   `[ z ]` - Toggle random mode
+-   `[ y ]` - Toggle single mode
+-   `[ R ]` - Toggle consume mode
+-   `[ Y ]` - Toggle replay gain mode
+-   `[ # ]` - Toggle bitrate visibility
+-   `[ Z ]` - Shuffle playlist
+-   `[ x ]` - Toggle crossfade mode
+-   `[ X ]` - Set crossfade
+-   `[ u ]` - Start music database update
+-   `[ : ]` - Execute command
+-   `[ Ctrl-F ]` - Apply filter
+-   `[ / ]` - Find item forward
+-   `[ ? ]` - Find item backward
+-   `[ , ]` - Jump to previous found item
+-   `[ . ]` - Jump to next found item
+-   `[ w ]` - Toggle find mode (normal/wrapped)
+-   `[ G ]` - Locate song in browser
+-   `[ ~ ]` - Locate song in media library
+-   `[ Ctrl-L ]` - Lock/unlock current screen
+-   `[ Left h ]` - Switch to master screen (left one)
+-   `[ Right l ]` - Switch to slave screen (right one)
+-   `[ E ]` - Locate song in tag editor
+-   `[ P ]` - Toggle display mode
+-   `[ \ ]` - Toggle user interface
+-   `[ ! ]` - Toggle displaying separators between albums
+-   `[ g ]` - Jump to given position in playing song (formats: mm:ss,
+    x%)
+-   `[ i ]` - Show song info
+-   `[ I ]` - Show artist info
+-   `[ L ]` - Toggle lyrics fetcher
+-   `[ F ]` - Toggle fetching lyrics for playing songs in background
+-   `[ q ]` - Quit
 
-*{{ic|q}} - Quit
-*{{ic|f}} - Seek forward
-*{{ic|b}} - Seek backward
-*{{ic|\}} - Switch between classic and alternative views
-*{{ic|#}} - Display bitrate of file
-*{{ic|i}} - Show song info
-*{{ic|I}} - Show artist info (saved in {{ic|$XDG_CONFIG_HOME/mpcplus/config/artists/ARTIST.txt}})
-*{{ic|L}} - Shuffle between available lyric databases
-*{{ic|l}} - Retrieve song lyrics for current song Show/hide lyrics
-*{{ic|>}} - Next track
-*{{ic|<}} - Previous track
-*{{ic|p}} - Play/Pause
-*{{ic|+}} - Increase volume 2%
-*{{ic|-}} - Decrease volume 2%
+### KEYS - PLAYLIST
 
-### Playback modes
+-   `[ Enter ]` - Play selected item
+-   `[ Delete ]` - Delete selected item(s) from playlist
+-   `[ c ]` - Clear playlist
+-   `[ C ]` - Clear playlist except selected item(s)
+-   `[ Ctrl-P ]` - Set priority of selected items
+-   `[ Ctrl-K m ]` - Move selected item(s) up
+-   `[ n Ctrl-J ]` - Move selected item(s) down
+-   `[ M ]` - Move selected item(s) to cursor position
+-   `[ A ]` - Add item to playlist
+-   `[ e ]` - Edit song
+-   `[ S ]` - Save playlist
+-   `[ Ctrl-V ]` - Sort playlist
+-   `[ Ctrl-R ]` - Reverse playlist
+-   `[ o ]` - Jump to current song
+-   `[ U ]` - Toggle playing song centering
 
-Notice the control panel in the upper right; shown in alternative mode:
+### KEYS - BROWSER
 
- 1:40/4:16 1082 kbps                            ──┤ Criminal ├──                                       Vol: 98%
- [playing]                             Disturbed - Indestructible (2008)                               '''[-z-c--]'''
+-   `[ Enter ]` - Enter directory/Add item to playlist and play it
+-   `[ Space ]` - Add item to playlist/select it
+-   `[ e ]` - Edit song
+-   `[ e ]` - Edit directory name
+-   `[ e ]` - Edit playlist name
+-   `[ 2 ]` - Browse MPD database/local filesystem
+-   ``[ ` ]`` - Toggle sort mode
+-   `[ o ]` - Locate playing song
+-   `[ Ctrl-H Backspace ]` - Jump to parent directory
+-   `[ Delete ]` - Delete selected items from disk
+-   `[ G ]` - Jump to playlist editor (playlists only)
 
-And again in classic mode:
- ─────────────────────────────────────────────────────────────────────────────────────────────────────────'''[zc]'''─
+### KEYS - SEARCH ENGINE
 
-This corresponds to the playback modes; ordered from left to right, they are:
+-   `[ Enter ]` - Add item to playlist and play it/change option
+-   `[ Space ]` - Add item to playlist
+-   `[ e ]` - Edit song
+-   `[ y ]` - Start searching
+-   `[ 3 ]` - Reset search constraints and clear results
 
-*{{ic|r}} - repeat mode '''[r-----]''' (Repeats the playlist after reaching the end.)
-*{{ic|z}} - random mode '''[-z----]'''
-*{{ic|y}} - single mode '''[--s---]''' (Only plays a single track and then stops.)
-*{{ic|R}} - consume mode '''[---c--]''' (Removes the current track from playlist after reaching the end.)
-*{{ic|x}} - crossfade mode '''[----x-]'''
+### KEYS - MEDIA LIBRARY
 
-The final "-" is only active when the user forces an update to the datebase via {{ic|u}}.
+-   `[ 4 ]` - Switch between two/three columns mode
+-   `[ Left h ]` - Previous column
+-   `[ Right l ]` - Next column
+-   `[ Enter ]` - Add item to playlist and play it
+-   `[ Space ]` - Add item to playlist
+-   `[ e ]` - Edit song
+-   `[ e ]` - Edit tag (left column)/album (middle/right column)
+-   ``[ ` ]`` - Toggle type of tag used in left column
+-   `[ m ]` - Toggle sort mode
 
-In order to loop a single track, turn on both single and repeat mode.
+### KEYS - PLAYLIST EDITOR
+
+-   `[ Left h ]` - Previous column
+-   `[ Right l ]` - Next column
+-   `[ Enter ]` - Add item to playlist and play it
+-   `[ Space ]` - Add item to playlist/select it
+-   `[ e ]` - Edit song
+-   `[ e ]` - Edit playlist name
+-   `[ Ctrl-K m ]` - Move selected item(s) up
+-   `[ n Ctrl-J ]` - Move selected item(s) down
+-   `[ Delete ]` - Delete selected playlists (left column)
+-   `[ Delete ]` - Delete selected item(s) from playlist (right column)
+-   `[ c ]` - Clear playlist
+-   `[ C ]` - Clear playlist except selected item(s)
+-   `[ Ctrl-P ]` - Set priority of selected items
+-   `[ Ctrl-K m ]` - Move selected item(s) up
+-   `[ n Ctrl-J ]` - Move selected item(s) down
+-   `[ M ]` - Move selected item(s) to cursor position
+-   `[ A ]` - Add item to playlist
+-   `[ e ]` - Edit song
+-   `[ S ]` - Save playlist
+-   `[ Ctrl-V ]` - Sort playlist
+-   `[ Ctrl-R ]` - Reverse playlist
+-   `[ o ]` - Jump to current song
+-   `[ U ]` - Toggle playing song centering
+
+### KEYS - LYRICS
+
+-   `[ Space ]` - Toggle reloading lyrics upon song change
+-   `[ e ]` - Open lyrics in external editor
+-   ``[ ` ]`` - Refetch lyrics
+
+### KEYS - TERMINAL WINDOWS
+
+-   `[ Alt-1 ]` - Set xfce4-terminal window transparency to 90%
+-   `[ Alt-2 ]` - Set xfce4-terminal window transparency to 80%
+-   `[ Alt-3 ]` - Set xfce4-terminal window transparency to 70%
+-   `[ Alt-4 ]` - Set xfce4-terminal window transparency to 60%
+-   `[ Alt-5 ]` - Set xfce4-terminal window transparency to 50%
+-   `[ Alt-6 ]` - Set xfce4-terminal window transparency to 40%
+-   `[ Alt-7 ]` - Set xfce4-terminal window transparency to 30%
+-   `[ Alt-8 ]` - Set xfce4-terminal window transparency to 20%
+-   `[ Alt-9 ]` - Set xfce4-terminal window transparency to 10%
+-   `[ Alt-0 ]` - Set xfce4-terminal window 100% opaque
+-   `[ Alt-r ]` - Raise/lower the Cava terminal window
+
+### KEYS - TINY TAG EDITOR
+
+-   `[ Enter ]` - Edit tag
+-   `[ y ]` - Save
+
+### KEYS - TAG EDITOR
+
+-   `[ Enter ]` - Edit tag/filename of selected item (left column)
+-   `[ Enter ]` - Perform operation on all/selected items (middle
+    column)
+-   `[ Space ]` - Switch to albums/directories view (left column)
+-   `[ Space ]` - Select item (right column)
+-   `[ Left h ]` - Previous column
+-   `[ Right l ]` - Next column
+-   `[ Ctrl-H Backspace ]` - Jump to parent directory (left column,
+    directories view)
 
 ## Tips and tricks
 
