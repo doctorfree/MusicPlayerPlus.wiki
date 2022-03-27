@@ -26,3 +26,8 @@ Welcome to the MusicPlayerPlus wiki.
 - [MMM-MacAddressScan Module](https://gitlab.com/doctorfree/MMM-MacAddressScan)
 - [MMM-InstagramView Module](https://gitlab.com/doctorfree/MMM-InstagramView)
 - [core-custom-local Debian package](https://gitlab.com/doctorfree/core-custom-local)
+
+## See also
+
+- [MPD documentation](https://mpd.readthedocs.io/en/stable/user.html)
+- [Mopidy setup](https://www.digitalneanderthal.com/post/ncmpcpp/)
