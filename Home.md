@@ -10,7 +10,13 @@ Welcome to the MusicPlayerPlus wiki.
 - [mpcplus(1)](mpcplus.1)
 - [mpcpluskeys(1)](mpcpluskeys.1)
 
+## Videos
+
+- [Short Demo of MusicPlayerPlus](https://youtu.be/y2yaHm04ELM?t=3) by [doctorfree](https://github.com/doctorfree) (1:29 minutes)
+- [Cool Retro Terminal](https://youtu.be/crtZHNclndQ) by [rwxrob](https://github.com/rwxrob) (27 minutes)
+
 ## Companion repositories
+
 - [MirrorCommand](https://gitlab.com/doctorfree/MirrorCommand)
 - [MirrorImages](https://gitlab.com/doctorfree/MirrorImages)
 - [DoctorFreeScripts](https://gitlab.com/doctorfree/DoctorFreeScripts)
