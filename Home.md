@@ -1,3 +1,22 @@
-Welcome to the MusicPlayerPlus wiki!
+Welcome to the MusicPlayerPlus wiki.
 
-[Introduction and Basic Usage](Introduction.md)
+## Companion repositories
+- [MirrorCommand](https://gitlab.com/doctorfree/MirrorCommand)
+- [MirrorImages](https://gitlab.com/doctorfree/MirrorImages)
+- [DoctorFreeScripts](https://gitlab.com/doctorfree/DoctorFreeScripts)
+- [RoonCommandLine](https://gitlab.com/doctorfree/RoonCommandLine)
+- [MMM-YouTubeWebView Module](https://gitlab.com/doctorfree/MMM-YouTubeWebView)
+- [MMM-TelegramCommands Module](https://gitlab.com/doctorfree/MMM-TelegramCommands)
+- [MMM-MacAddressScan Module](https://gitlab.com/doctorfree/MMM-MacAddressScan)
+- [MMM-InstagramView Module](https://gitlab.com/doctorfree/MMM-InstagramView)
+- [core-custom-local Debian package](https://gitlab.com/doctorfree/core-custom-local)
+
+## Pages
+
+- [MusicPlayerPlus Introduction](https://github.com/doctorfree/MusicPlayerPlus/wiki/Introduction)
+
+## Man Pages
+
+- [mpcava(1)](mpcava.1)
+- [mpcplus(1)](mpcplus.1)
+- [mpcpluskeys(1)](mpcpluskeys.1)

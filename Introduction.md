@@ -1,3 +1,5 @@
+# MusicPlayerPlus Introduction
+
 [https://github.com/doctorfree/MusicPlayerPlus/mpcplus Mpcplus] is an [[mpd]] client (compatible with [https://mopidy.com/ mopidy]) with a UI very similar to ''ncmpc'', but it provides new useful features such as support for regular expressions for library searches, extended song format, items filtering, the ability to sort playlists, and a local filesystem browser.
 
 To use it, a functional ''mpd'' must be present on the system since ''mpcplus''/''mpd'' work together in a client/server relationship.
