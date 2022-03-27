@@ -85,12 +85,110 @@ The sample mpcplus configuration and bindings files can be used to
 initialize a user's mpcplus client configuration by executing the
 `mpcinit` command.
 
-## Basic usage
+## Usage
 
-### Loading mpcplus
+The usage messages for `mpcava`, `mpcplus`, and `cava` provide a brief
+summary of the command line options:
 
-Load mpcplus in a shell:
- $ mpcplus
+```
+Usage: mpcava [-c] [-C client] [-f] [-h] [-q] [-r] [-t] [-u]
+Where:
+	-c indicates use cantata MPD client rather than mpcplus
+	-C 'client' indicates use 'client' MPD client rather than mpcplus
+	-f indicates fullscreen display
+	-h indicates half-height for cava window (with -f only)
+	-q indicates quarter-height for cava window (with -f only)
+	-r indicates use retro terminal emulator
+	-t indicates use tilix terminal emulator
+	-u displays this usage message and exits
+```
+
+```
+Usage: mpcplus [options]...
+Options:
+  -h [ --host ] HOST (=localhost)       connect to server at host
+  -p [ --port ] PORT (=6600)            connect to server at port
+  --current-song [=FORMAT(={{{(%l) }{{%a - }%t}}|{%f}})]
+                                        print current song using given format 
+                                        and exit
+  -c [ --config ] PATH (=~/.config/mpcplus/config AND ~/.mpcplus/config)
+                                        specify configuration file(s)
+  --ignore-config-errors                ignore unknown and invalid options in 
+                                        configuration files
+  --test-lyrics-fetchers                check if lyrics fetchers work
+  -b [ --bindings ] PATH (=~/.config/mpcplus/bindings AND ~/.mpcplus/bindings)
+                                        specify bindings file(s)
+  -s [ --screen ] SCREEN                specify the startup screen
+  -S [ --slave-screen ] SCREEN          specify the startup slave screen
+  -? [ --help ]                         show help message
+  -v [ --version ]                      display version information
+  -q [ --quiet ]                        suppress logs and excess output
+```
+
+The mpcplus MPD client has an extensive set of key bindings that allow
+quick and easy control of MPD, searches, lyrics display, client navigation,
+and much more via the keyboard. View the
+[**mpcpluskeys man page**](mpcpluskeys.1) with the command
+`man mpcpluskeys`.
+
+```
+Usage : cava [options]
+Visualize audio input in terminal. 
+
+Options:
+    -p          path to config file
+    -v          print version
+
+Keys:
+        Up        Increase sensitivity
+        Down      Decrease sensitivity
+        Left      Decrease number of bars
+        Right     Increase number of bars
+        r         Reload config
+        c         Reload colors only
+        f         Cycle foreground color
+        b         Cycle background color
+        q         Quit
+
+All options are specified in a config file. See `/home/username/.config/cava/`
+```
+
+### Example client invocations
+The `mpcava` command is intended to serve as the primary interface to invoke
+the `mpcplus` MPD client and `cava` spectrum visualizer. The `mpcava` command
+utilizes several different terminal emulators and can also be used to invoke
+any specified MPD client. Some example invocations of `mpcava` follow.
+
+Open the mpcplus client and cava visualizer in fullscreen mode. The client
+will open in the xfce4-terminal emulator and the visualizer in gnome-terminal:
+
+`mpcava -f`
+
+Open the mpcplus client and cava visualizer in fullscreen mode using the
+tilix terminal emulator and displaying the visualizer using quarter-height:
+
+`mpcava -f -q -t`
+
+Open the cantata MPD graphical client and cava visualizer:
+
+`mpcava -c`
+
+Open the mpcplus client in the cool-retro-term terminal and cava visualizer
+in gnome-terminal:
+
+`mpcava -r`
+
+The mpcplus MPD client can be opened directly without using mpcava.
+Similarly, the cava spectrum visualizer can be opened directly without mpcava.
+
+`mpcplus` # In one terminal window
+
+`cava`    # In another terminal window
+
+To test the mpcplus lyrics fetchers:
+
+`mpcplus --test-lyrics-fetchers`
+
 
 ### Different views
 
