@@ -1,5 +1,15 @@
 Welcome to the MusicPlayerPlus wiki.
 
+## Pages
+
+- [MusicPlayerPlus Introduction](https://github.com/doctorfree/MusicPlayerPlus/wiki/Introduction)
+
+## Man Pages
+
+- [mpcava(1)](mpcava.1)
+- [mpcplus(1)](mpcplus.1)
+- [mpcpluskeys(1)](mpcpluskeys.1)
+
 ## Companion repositories
 - [MirrorCommand](https://gitlab.com/doctorfree/MirrorCommand)
 - [MirrorImages](https://gitlab.com/doctorfree/MirrorImages)
@@ -10,13 +20,3 @@ Welcome to the MusicPlayerPlus wiki.
 - [MMM-MacAddressScan Module](https://gitlab.com/doctorfree/MMM-MacAddressScan)
 - [MMM-InstagramView Module](https://gitlab.com/doctorfree/MMM-InstagramView)
 - [core-custom-local Debian package](https://gitlab.com/doctorfree/core-custom-local)
-
-## Pages
-
-- [MusicPlayerPlus Introduction](https://github.com/doctorfree/MusicPlayerPlus/wiki/Introduction)
-
-## Man Pages
-
-- [mpcava(1)](mpcava.1)
-- [mpcplus(1)](mpcplus.1)
-- [mpcpluskeys(1)](mpcpluskeys.1)
