@@ -1,17 +1,78 @@
 # MusicPlayerPlus Introduction
 
-[https://github.com/doctorfree/MusicPlayerPlus/mpcplus Mpcplus] is an [[mpd]] client (compatible with [https://mopidy.com/ mopidy]) with a UI very similar to ''ncmpc'', but it provides new useful features such as support for regular expressions for library searches, extended song format, items filtering, the ability to sort playlists, and a local filesystem browser.
+[https://github.com/doctorfree/MusicPlayerPlus/mpcplus Mpcplus] is an mpd
+client (compatible with [https://mopidy.com/ mopidy]) with a UI very similar
+to ''ncmpc'', but it provides new useful features such as support for regular
+expressions for library searches, extended song format, items filtering, the
+ability to sort playlists, and a local filesystem browser.
 
-To use it, a functional ''mpd'' must be present on the system since ''mpcplus''/''mpd'' work together in a client/server relationship.
+To use it, a functional ''mpd'' must be present on the system since
+''mpcplus''/''mpd'' work together in a client/server relationship.
 
 ## Installation
 
 To install download the latest Debian or RPM format package from the
 [MusicPlayerPlus Releases](https://github.com/doctorfree/MusicPlayerPlus/releases).
 
+## MPD Server Configuration
+Edit `/etc/mpd.conf`, uncomment the `music_directory` entry and
+set the value to the location of your music library. For example,
+
+```
+music_directory		"/u/audio/Music"
+```
+
+Adjust the `audio_output` settings in `mpd.conf`. MPD must have at least
+one `audio_output` configured and in order to use the spectrum visualizer
+as configured by default it is necessary to configure a second `audio_output`
+in MPD.
+
+A FIFO `audio_output` is used as a data source for the Cava spectrum visualizer.
+To configure this output, add the following to `/etc/mpd.conf`:
+
+```
+audio_output {
+    type            "fifo"
+    name            "Visualizer feed"
+    path            "/tmp/mpd.fifo"
+    format          "44100:16:2"
+}
+```
+
+An example ALSA `audio_output` configuration in `/etc/mpd.conf`:
+
+```
+audio_output {
+	type		"alsa"
+	name		"My ALSA Device"
+    buffer_time "50000"   # (50ms); default is 500000 microseconds (0.5s)
+#	device		"hw:0,0"	# optional
+#	mixer_type      "hardware"      # optional
+#	mixer_device	"default"	# optional
+#	mixer_control	"PCM"		# optional
+#	mixer_index	"0"		# optional
+}
+```
+
+Or, to use PulseAudio:
+
+```
+audio_output {  
+    type  "pulse"  
+    name  "pulse audio"
+    device         "pulse" 
+    mixer_type      "hardware" 
+}  
+```
+
+MPD is a powerful and flexible music player server with many configuration
+options. Additional MPD configuration may be desired. See the
+[MPD User's Manual](https://mpd.readthedocs.io/en/stable/user.html)
+
 ## Basic configuration
 
-The shell "GUI" for ''mpcplus'' is highly customizable. Edit {{ic|$XDG_CONFIG_HOME/mpcplus/config}} to your liking. If, after installation, {{ic|$XDG_CONFIG_HOME/mpcplus/config}} has not been created, simply copy the sample config, [[File_permissions_and_attributes#Changing_ownership|change owner]] and edit at the very least the following three configuration options:
+The shell "GUI" for ''mpcplus'' is highly customizable. Edit {{ic|$XDG_CONFIG_HOME/mpcplus/config}} to your liking. If, after installation, {{ic|$XDG_CONFIG_HOME/mpcplus/config}} has not been created, simply copy the sample config,
+and edit at the very least the following three configuration options:
 
 * '''mpd_host''' - Should point to the host on which ''mpd'' resides, can be "localhost", "127.0.0.1" or "::1" if on the same machine. To connect with a password, write "''password''@''host''"
 * '''mpd_port''' - The default of ''mpd'' should be "6600"
@@ -23,19 +84,6 @@ For inspiration, see the following resources:
 The sample mpcplus configuration and bindings files can be used to
 initialize a user's mpcplus client configuration by executing the
 `mpcinit` command.
-
-## Enabling visualization
-
-For visualization, add a few lines to {{ic|/etc/mpd.conf}} or {{ic|~/.config/mpd/mpd.conf}} to enable the generation of the [[Wikipedia:Fast Fourier transform|fast Fourier transform]] data for the visualization:
-
- audio_output {
-     type                    "fifo"
-     name                    "my_fifo"
-     path                    "/tmp/mpd.fifo"
-     format                  "44100:16:2"
- }
-
-{{Note|You may need to add an {{ic|audio_output}} section for the normal audio output. See [[Music Player Daemon#Audio configuration]] for details.}}
 
 ## Basic usage
 
@@ -113,6 +161,6 @@ The other option {{ic|Rename Files}} does the exact opposite. It takes the Tags 
 
 ### Notification on song change
 
-The {{ic|execute_on_song_change}} command can be coupled with ''notify-send'' to generate notifications whenever the song changes (and upon application launch). This is contingent upon having a [[Desktop_notifications|notification server]] installed and configured. Edit {{ic|$XDG_CONFIG_HOME/mpcplus/config}}, for example:
+The {{ic|execute_on_song_change}} command can be coupled with ''notify-send'' to generate notifications whenever the song changes (and upon application launch). This is contingent upon having a notification server installed and configured. Edit {{ic|$XDG_CONFIG_HOME/mpcplus/config}}, for example:
 
  execute_on_song_change = notify-send "Now Playing" "$(mpc --format '%title% \n%artist% - %album%' current)"
