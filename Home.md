@@ -12,6 +12,7 @@ Welcome to the MusicPlayerPlus wiki.
 
 ## Videos
 
+- [![MusicPlayerPlus Intro](https://i.imgur.com/IBGGjSx.png)](https://www.youtube.com/watch?v=r7XLA9tO45Q "MusicPlayerPlus ASCIImatics Intro")
 - [Short Demo of MusicPlayerPlus](https://youtu.be/y2yaHm04ELM?t=3) by [doctorfree](https://github.com/doctorfree) (1:29 minutes)
 - [Cool Retro Terminal](https://youtu.be/crtZHNclndQ) by [rwxrob](https://github.com/rwxrob) (27 minutes)
 
