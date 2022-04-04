@@ -2,7 +2,8 @@ Welcome to the MusicPlayerPlus wiki.
 
 ## Pages
 
-- [MusicPlayerPlus Introduction](https://github.com/doctorfree/MusicPlayerPlus/wiki/Introduction)
+- [MusicPlayerPlus Introduction](https://github.com/doctorfree/MusicPlayerPlus/wiki/Introduction) : A brief introduction to the commands included in MusicPlayerPlus and their usage
+- [Anatomy of an ASCIImatics Script](Asciimatics-Anatomy) : An annotated description of an example ASCIImatics animation script with code fragments and flow examination (for developers)
 
 ## Man Pages
 
