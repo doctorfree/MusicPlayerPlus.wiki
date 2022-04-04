@@ -11,6 +11,25 @@ The included code fragments will be annotated with comments where necessary
 to provide a clearer explanation of what is intended. Comments in Python
 begin with the hash character (`#`) and extend to the end of that line.
 
+## Table of contents
+
+1. [Script Usage](#script-usage)
+    1. [Synopsis](#synopsis)
+    1. [Command Line Options](#command-line-options)
+    1. [Description](#description)
+    1. [Examples](#examples)
+1. [Program Flow](#program-flow)
+    1. [Module Imports](#module-imports)
+    1. [Argument Processing](#argument-processing)
+    1. [Initialization and FIFO creation](#initialization-and-fifo-creation)
+    1. [Main Program Screen.wrapper](#main-program-screen.wrapper)
+    1. [Signal Handler](#signal-handler)
+    1. [ASCIImatics Effects and Renderers](#asciimatics-effects-and-renderers)
+1. [Entire Program](#entire-program)
+1. [Video](#video)
+1. [Author](#author)
+1. [Licensing](#licensing)
+
 ## Script Usage
 
 First let's look at this ASCIImatics script's usage in normal use to
@@ -249,7 +268,7 @@ Again we clean up temporary files/directories and fade the audio.
         sys.exit(0)
 ```
 
-### ASCIImatics Effects and Renderers, _mpplus Class
+### ASCIImatics Effects and Renderers
 
 `_mpplus` is our ASCIImatics effects and renderers class. This is the class
 provided as the argument to `Screen.wrapper` in the main program while loop.
@@ -883,6 +902,12 @@ if __name__ == "__main__":
         except ResizeScreenError:
             pass
 ```
+
+## Video
+
+See what the script looks like in action by viewing this YouTube video:
+
+[![MusicPlayerPlus Intro](https://i.imgur.com/UH2A21h.png)](https://www.youtube.com/watch?v=r7XLA9tO45Q "MusicPlayerPlus ASCIImatics Intro")
 
 ## Author
 Written by Ronald Record github@ronrecord.com
