@@ -70,7 +70,7 @@ When invoked from the command line the script initiates the following flow.
 
 The script first imports the Python and ASCIImatics modules it utilizes:
 
-```Python
+```python
 #!/usr/bin/env python3
 #
 # Import the standard Python modules we use
@@ -99,7 +99,7 @@ from asciimatics.exceptions import ResizeScreenError
 
 Command line arguments are processed using `argparse`:
 
-```Python
+```python
     parser = argparse.ArgumentParser()
     parser.add_argument("-a", "--audio", help="audio file to play during effects")
     parser.add_argument("-c", "--cycle", help="number of times to cycle back through effects")
@@ -131,7 +131,7 @@ This script uses the `mplayer` command to optionally play music
 during the animation. The initial setup includes the creation of
 a named pipe (FIFO) to communicate with the `mplayer` process.
 
-```Python
+```python
     # Initialize the handle to the mplayer subprocess to None
     play_song = None
     # A temporary directory to hold the mplayer FIFO is created
@@ -168,7 +168,7 @@ A typical ASCIImatics script will enter a while loop, calling
 defined in the script. Here we examine the flow of the main body of
 the program when invoking the screen wrapper class.
 
-```Python
+```python
     while True:
         try:
             # `_mpplus` is our class, defined in a subsequent section below
@@ -220,7 +220,7 @@ will perform similar actions as is done in the main program flow
 described above in the case of program execution interruption.
 Again we clean up temporary files/directories and fade the audio.
 
-```Python
+```python
     def signal_handler(signal_number, frame):
         if debug:
             print("In signal handler with\nsignal number = " + str(signal_number))
@@ -256,7 +256,7 @@ provided as the argument to `Screen.wrapper` in the main program while loop.
 Here we define ASCImatics `scenes` which are then played for the specified
 number of cycles.
 
-```Python
+```python
 def _mpplus(screen):
     # Start with an empty list of scenes
     scenes = []
@@ -523,7 +523,7 @@ def _mpplus(screen):
 Putting all these together we have the entire ASCIImatics animation script
 for `asciimpplus`:
 
-```Python
+```python
 #!/usr/bin/env python3
 
 from __future__ import division
