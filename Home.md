@@ -6,9 +6,16 @@ Welcome to the MusicPlayerPlus wiki.
 
 ## Man Pages
 
-- [mpcava(1)](mpcava.1)
-- [mpcplus(1)](mpcplus.1)
-- [mpcpluskeys(1)](mpcpluskeys.1)
+- [asciijulia(1)](asciijulia.1) : asciimatics animation of a Julia Set
+- [asciimpplus(1)](asciimpplus.1) : asciimatics animation of MusicPlayerPlus intro
+- [asciiplasma(1)](asciiplasma.1) : asciimatics animation with Plasma effect
+- [mpcinit(1)](mpcinit.1) : MusicPlayerPlus initialization
+- [mpcplus-tmux(1)](mpcplus-tmux.1) : MusicPlayerPlus in a tmux session
+- [mpcplus(1)](mpcplus.1) : MusicPlayerPlus MPD client
+- [mpcpluskeys(1)](mpcpluskeys.1) : Cheat sheet for `mpcplus` MPD client navigation
+- [mpplus(1)](mpplus.1) : Primary MusicPlayerPlus user interface
+- [mppsplash-tmux(1)](mppsplash-tmux.1) : MusicPlayerPlus asciimatics animations in a tmux session
+- [mppsplash(1)](mppsplash.1) : MusicPlayerPlus asciimatics animations
 
 ## Videos
 
