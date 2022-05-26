@@ -26,6 +26,7 @@ Welcome to the MusicPlayerPlus wiki.
 
 ## Companion repositories
 
+- [Asciiville](https://github.com/doctorfree/Asciiville)
 - [MirrorCommand](https://gitlab.com/doctorfree/MirrorCommand)
 - [MirrorImages](https://gitlab.com/doctorfree/MirrorImages)
 - [DoctorFreeScripts](https://gitlab.com/doctorfree/DoctorFreeScripts)
