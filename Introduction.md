@@ -87,19 +87,56 @@ initialize a user's mpcplus client configuration by executing the
 
 ## Usage
 
-The usage messages for `mpcava`, `mpcplus`, and `cava` provide a brief
+The usage messages for `mpplus`, `mpcplus`, and `mppcava` provide a brief
 summary of the command line options:
 
 ```
-Usage: mpcava [-c] [-C client] [-f] [-h] [-q] [-r] [-t] [-u]
-Where:
+Usage: mpplus [-A] [-a] [-b] [-c] [-C client] [-D] [-d music_directory]
+		[-g] [-f] [-h] [-i] [-jJ] [-k] [-m]
+		[-M alsaconf|enable|disable|restart|start|stop|status]
+		[-n num] [-N] [-p] [-P script] [-q] [-r] [-R] [-s song]
+		[-S] [-t] [-T] [-u] [-v viz_comm] [-z fzmpopt]
+MPCplus/Visualizer options:
+	-A indicates display album cover art (implies tmux session)
 	-c indicates use cantata MPD client rather than mpcplus
 	-C 'client' indicates use 'client' MPD client rather than mpcplus
 	-f indicates fullscreen display
-	-h indicates half-height for cava window (with -f only)
-	-q indicates quarter-height for cava window (with -f only)
+	-g indicates do not use gradient colors for spectrum visualizer
+	-i indicates start mpplus in interactive mode
+	-h indicates half-height for visualizer window (with -f only)
+	-P script specifies the ASCIImatics script to run in visualizer pane
+	-q indicates quarter-height for visualizer window (with -f only)
 	-r indicates use retro terminal emulator
 	-t indicates use tilix terminal emulator
+	-v 'viz_comm' indicates use visualizer 'viz_comm' rather than mppcava
+ASCIImatics animation options:
+	-a indicates play audio during ASCIImatics display
+	-b indicates use backup audio during ASCIImatics display
+	-j indicates use Julia Set scenes in ASCIImatics display
+	-J indicates Julia Set with several runs using different parameters
+	-m indicates use MusicPlayerPlus scenes in ASCIImatics display
+	-n num specifies the number of times to cycle ASCIImatics scenes
+	-N indicates use alternate comments in Plasma ASCIImatics scenes
+	-p indicates use Plasma scenes in ASCIImatics display
+	-s song specifies a song to accompany an ASCIImatics animation
+		'song' can be the full pathname to an audio file or a
+		relative pathname to an audio file in the MPD music library
+		or $HOME/Music/
+	-S indicates display ASCIImatics splash animation
+General options:
+	-D indicates download album cover art
+	-d 'music_directory' specifies the music directory to use for
+		downloaded album cover art (without this option -D will use
+		the 'music_directory' setting in '~/.config/mpd/mpd.conf'
+	-k indicates kill MusicPlayerPlus tmux sessions and ASCIImatics scripts
+	-M 'action' can be used to control the Music Player Daemon (MPD)
+	    or configure the ALSA sound system
+		ALSA configuration will update the ALSA configuration in '/etc/asound.conf'
+	-R indicates record tmux session with asciinema
+	-T indicates use a tmux session for either ASCIImatics or mpcplus
+	-z fzmpopt specifies the fzmp option and invokes fzmp to
+		list/search/select media in the MPD library.
+		Valid values for fzmpopt are 'a', 'A', 'g', 'p', or 'P'
 	-u displays this usage message and exits
 ```
 
@@ -132,7 +169,7 @@ and much more via the keyboard. View the
 `man mpcpluskeys`.
 
 ```
-Usage : cava [options]
+Usage : mppcava [options]
 Visualize audio input in terminal. 
 
 Options:
@@ -150,40 +187,54 @@ Keys:
         b         Cycle background color
         q         Quit
 
-All options are specified in a config file. See `/home/username/.config/cava/`
+All options are specified in a config file. See `~/.config/mppcava/`
 ```
 
 ### Example client invocations
-The `mpcava` command is intended to serve as the primary interface to invoke
-the `mpcplus` MPD client and `cava` spectrum visualizer. The `mpcava` command
+The `mpplus` command is intended to serve as the primary interface to invoke
+the `mpcplus` MPD client and `mppcava` spectrum visualizer. The `mpplus` command
 utilizes several different terminal emulators and can also be used to invoke
-any specified MPD client. Some example invocations of `mpcava` follow.
+any specified MPD client. Some example invocations of `mpplus` follow.
 
-Open the mpcplus client and cava visualizer in fullscreen mode. The client
-will open in the xfce4-terminal emulator and the visualizer in gnome-terminal:
+Open the mpcplus client and spectrum visualizer in fullscreen mode:
 
-`mpcava -f`
+`mpplus -f`
 
-Open the mpcplus client and cava visualizer in fullscreen mode using the
+Open the mpcplus client and mppcava visualizer in fullscreen mode using the
 tilix terminal emulator and displaying the visualizer using quarter-height:
 
-`mpcava -f -q -t`
+`mpplus -f -q -t`
 
-Open the cantata MPD graphical client and cava visualizer:
+Open the cantata MPD graphical client and mppcava visualizer:
 
-`mpcava -c`
+`mpplus -c`
 
-Open the mpcplus client in the cool-retro-term terminal and cava visualizer
+Open the mpcplus client in the cool-retro-term terminal and mppcava visualizer
 in gnome-terminal:
 
-`mpcava -r`
+`mpplus -r`
 
-The mpcplus MPD client can be opened directly without using mpcava.
-Similarly, the cava spectrum visualizer can be opened directly without mpcava.
+Browse, list, search, and select media in the MPD library using the
+`fzf` fuzzy finder utility.
+
+Search artist then filter by album using `fzf`:
+
+`mpplus -z a`
+
+Search all songs in the library using `fzf`:
+
+`mpplus -z A`
+
+Search the current playlist using `fzf`:
+
+`mpplus -z p`
+
+The mpcplus MPD client can be opened directly without using mpplus.
+Similarly, the mppcava spectrum visualizer can be opened directly without mpplus.
 
 `mpcplus` # In one terminal window
 
-`cava`    # In another terminal window
+`mppcava` # In another terminal window
 
 To test the mpcplus lyrics fetchers:
 
@@ -352,8 +403,10 @@ To test the mpcplus lyrics fetchers:
 -   `[ e ]` - Open lyrics in external editor
 -   ``[ ` ]`` - Refetch lyrics
 
-### KEYS - TERMINAL WINDOWS
+# KEYS - TERMINAL WINDOWS
 
+-   `[ Alt-f ]` - Open the fuzzy finder to search/select media
+-   `[ Alt-r ]` - Raise/lower the spectrum visualizer window
 -   `[ Alt-1 ]` - Set xfce4-terminal window transparency to 90%
 -   `[ Alt-2 ]` - Set xfce4-terminal window transparency to 80%
 -   `[ Alt-3 ]` - Set xfce4-terminal window transparency to 70%
@@ -364,7 +417,22 @@ To test the mpcplus lyrics fetchers:
 -   `[ Alt-8 ]` - Set xfce4-terminal window transparency to 20%
 -   `[ Alt-9 ]` - Set xfce4-terminal window transparency to 10%
 -   `[ Alt-0 ]` - Set xfce4-terminal window 100% opaque
--   `[ Alt-r ]` - Raise/lower the Cava terminal window
+
+# KEYS - TMUX SESSIONS
+
+-   `[ Alt-PgDn ]`     - Next window
+-   `[ Shift-Right ]`  - Next window
+-   `[ Alt-PgUp ]`     - Previous window
+-   `[ Shift-Left ]`   - Previous window
+-   `[ Alt-x ]`        - Prompt to kill session
+-   `[ Alt-X ]`        - Kill session
+-   `[ Alt-Left ]`     - Move pane focus to left
+-   `[ Alt-Right ]`    - Move pane focus to right
+-   `[ Alt-Up ]`       - Move pane focus up
+-   `[ Alt-Down ]`     - Move pane focus down
+
+When `mpcplus` is executed in a `tmux` session `Shift-Right Arrow` will switch
+to a tmux window running the fuzzy media finder `fzmp`.
 
 ### KEYS - TINY TAG EDITOR
 
