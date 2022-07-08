@@ -15,7 +15,7 @@ To install download the latest Debian or RPM format package from the
 [MusicPlayerPlus Releases](https://github.com/doctorfree/MusicPlayerPlus/releases).
 
 ## MPD Server Configuration
-Edit `/etc/mpd.conf`, uncomment the `music_directory` entry and
+Edit `~/.config/mpd/mpd.conf`, uncomment the `music_directory` entry and
 set the value to the location of your music library. For example,
 
 ```
@@ -28,7 +28,7 @@ as configured by default it is necessary to configure a second `audio_output`
 in MPD.
 
 A FIFO `audio_output` is used as a data source for the Cava spectrum visualizer.
-To configure this output, add the following to `/etc/mpd.conf`:
+To configure this output, add the following to `~/.config/mpd/mpd.conf`:
 
 ```
 audio_output {
@@ -39,7 +39,7 @@ audio_output {
 }
 ```
 
-An example ALSA `audio_output` configuration in `/etc/mpd.conf`:
+An example ALSA `audio_output` configuration in `~/.config/mpd/mpd.conf`:
 
 ```
 audio_output {

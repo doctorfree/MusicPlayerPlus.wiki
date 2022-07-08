@@ -170,6 +170,8 @@ the **mpcplus** music player client.
 
 # KEYS - TERMINAL WINDOWS
 
+-   `[ Alt-f ]` - Open the fuzzy finder to search/select media
+-   `[ Alt-r ]` - Raise/lower the spectrum visualizer window
 -   `[ Alt-1 ]` - Set xfce4-terminal window transparency to 90%
 -   `[ Alt-2 ]` - Set xfce4-terminal window transparency to 80%
 -   `[ Alt-3 ]` - Set xfce4-terminal window transparency to 70%
@@ -180,7 +182,22 @@ the **mpcplus** music player client.
 -   `[ Alt-8 ]` - Set xfce4-terminal window transparency to 20%
 -   `[ Alt-9 ]` - Set xfce4-terminal window transparency to 10%
 -   `[ Alt-0 ]` - Set xfce4-terminal window 100% opaque
--   `[ Alt-r ]` - Raise/lower the Cava terminal window
+
+# KEYS - TMUX SESSIONS
+
+-   `[ Alt-PgDn ]`     - Next window
+-   `[ Shift-Right ]`  - Next window
+-   `[ Alt-PgUp ]`     - Previous window
+-   `[ Shift-Left ]`   - Previous window
+-   `[ Alt-x ]`        - Prompt to kill session
+-   `[ Alt-X ]`        - Kill session
+-   `[ Alt-Left ]`     - Move pane focus to left
+-   `[ Alt-Right ]`    - Move pane focus to right
+-   `[ Alt-Up ]`       - Move pane focus up
+-   `[ Alt-Down ]`     - Move pane focus down
+
+When `mpcplus` is executed in a `tmux` session `Shift-Right Arrow` will switch
+to a tmux window running the fuzzy media finder `fzmp`.
 
 # KEYS - TINY TAG EDITOR
 
