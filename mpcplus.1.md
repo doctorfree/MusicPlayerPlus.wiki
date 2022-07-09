@@ -48,7 +48,7 @@ $XDG_CONFIG_HOME/mpcplus/config and $HOME/.mpcplus/config files. If no
 configuration is found, mpcplus uses its default configuration. An example
 configuration file containing all default values is provided with
 MusicPlayerPlus and can be found in
-[/usr/share/musicplayerplus/mpcplus/config](/usr/share/musicplayerplus/mpcplus/config)
+[/usr/share/musicplayerplus/mpcplus/config](https://github.com/doctorfree/MusicPlayerPlus/blob/master/mpcplus/doc/config)
 
 Note: Configuration option values can either be enclosed in quotation marks or not.
  - If they are enclosed, the leftmost and the rightmost quotation marks are treated as delimiters, therefore it is not necessary to escape quotation marks you use within the value itself.
@@ -332,7 +332,7 @@ When mpcplus starts, it tries to read bindings from
 $XDG_CONFIG_HOME/mpcplus/bindings and ~/.mpcplus/bindings files. If no bindings
 file is found, mpcplus uses the defaults. An example bindings file with default
 values can be found in
-[/usr/share/musicplayerplus/mpcplus/mpcplus-cheat-sheet.md](/usr/share/musicplayerplus/mpcplus/mpcplus-cheat-sheet.md)
+[/usr/share/musicplayerplus/mpcplus/mpcplus-cheat-sheet.md](https://github.com/doctorfree/MusicPlayerPlus/tree/master/share/mpcplus-cheat-sheet.md)
 
 Mpcplus includes bindings to integrate with `mppcava`, a customized fork of
 the Cava spectrum visualizer. By default, these bindings are Alt-0 through
