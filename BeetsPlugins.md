@@ -64,6 +64,18 @@ smartplaylist:
     playlist_dir: ~/.config/mpd/playlists
     forward_slash: no
     playlists:
+        - name: 'rating.m3u'
+          query: 'rating:0.4..1.0'
+
+        - name: 'not_played.m3u'
+          query: '-play_count: artist:'
+
+        - name: beatles.m3u
+          query: 'artist:Beatles'
+
+        - name: 'dylan.m3u'
+          query: 'artist:Dylan'
+
         - name: 'ReleasedIn$year.m3u'
           query: 'year::195(0|1|2|3|4|5|6|7|8|9)'
 
