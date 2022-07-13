@@ -51,13 +51,58 @@ Beets plugins are installed:
 ## Beets Plugin Configuration
 
 Beets plugins are configured in `~/.config/beets/config.yaml`.
-The following snippet of the default MusicPlayerPlus Beets `config.yaml`
-illustrates how some of the Beets plugins are configured.
+The default MusicPlayerPlus Beets `config.yaml` illustrates how
+the Beets plugins are configured.
 
 ```
-...
+directory: ~/Music
+library: ~/.config/beets/musiclibrary.db
 
-plugins: duplicates edit fromfilename hook importadded info lyrics lastgenre missing mbsync mpdstats smartplaylist mpdupdate unimported
+import:
+    copy: no
+    move: yes
+    write: yes
+    incremental: yes
+    quiet: yes
+    resume: yes
+    from_scratch: yes
+    default_action: apply
+    detail: yes
+    non_rec_action: ask
+    duplicate_action: skip
+    group_albums: no
+    autotag: yes
+    bell: no
+    log: ~/.config/beets/import.log
+
+plugins:
+    - describe
+    - duplicates
+    - edit
+    - fromfilename
+    - hook
+    - importadded
+    - info
+    - lyrics
+    - lastgenre
+    - missing
+    - mbsync
+    - mpdstats
+    - playlist
+    - smartplaylist
+    - mpdupdate
+    - unimported
+
+mpdstats:
+    host: localhost
+    port: 6600
+    rating: yes
+    rating_mix: 0.75
+
+playlist:
+  auto: yes
+  playlist_dir: ~/.config/mpd/playlists
+  relative_to: ~/Music
 
 smartplaylist:
     relative_to: ~/Music
@@ -67,42 +112,71 @@ smartplaylist:
         - name: 'rating.m3u'
           query: 'rating:0.4..1.0'
 
-        - name: 'not_played.m3u'
-          query: '-play_count: artist:'
+#       - name: 'not_played.m3u'
+#         query: '-play_count: artist:'
 
-        - name: beatles.m3u
-          query: 'artist:Beatles'
+#       - name: beatles.m3u
+#         query: 'artist:Beatles'
 
-        - name: 'dylan.m3u'
-          query: 'artist:Dylan'
+        - name: 'ween.m3u'
+          query: 'artist:Ween'
 
-        - name: 'ReleasedIn$year.m3u'
-          query: 'year::195(0|1|2|3|4|5|6|7|8|9)'
+        - name: 1940s.m3u
+          query: 'year:1940..1949'
 
-        - name: 'ReleasedIn$year.m3u'
-          query: 'year::196(0|1|2|3|4|5|6|7|8|9)'
+        - name: 1950s.m3u
+          query: 'year:1950..1959'
+
+        - name: 1960s.m3u
+          query: 'year:1960..1969'
+
+        - name: 1970s.m3u
+          query: 'year:1970..1979'
+
+        - name: 1980s.m3u
+          query: 'year:1980..1989'
+
+        - name: 1990s.m3u
+          query: 'year:1990..1999'
+
+        - name: 2000s.m3u
+          query: 'year:2000..2009'
+
+        - name: 2010s.m3u
+          query: 'year:2010..2019'
+
+        - name: 2020s.m3u
+          query: 'year:2020..2029'
+
+#       - name: 'ReleasedIn$year.m3u'
+#         query: 'year::195(0|1|2|3|4|5|6|7|8|9)'
+
+#       - name: 'ReleasedIn$year.m3u'
+#         query: 'year::196(0|1|2|3|4|5|6|7|8|9)'
 
         - name: 'ReleasedIn$year.m3u'
           query: 'year::197(0|1|2|3|4|5|6|7|8|9)'
 
-        - name: 'ReleasedIn$year.m3u'
-          query: 'year::198(0|1|2|3|4|5|6|7|8|9)'
+#       - name: 'ReleasedIn$year.m3u'
+#         query: 'year::198(0|1|2|3|4|5|6|7|8|9)'
 
-        - name: 'ReleasedIn$year.m3u'
-          query: 'year::199(0|1|2|3|4|5|6|7|8|9)'
+#       - name: 'ReleasedIn$year.m3u'
+#         query: 'year::199(0|1|2|3|4|5|6|7|8|9)'
 
-        - name: 'ReleasedIn$year.m3u'
-          query: 'year::200(0|1|2|3|4|5|6|7|8|9)'
+#       - name: 'ReleasedIn$year.m3u'
+#         query: 'year::200(0|1|2|3|4|5|6|7|8|9)'
 
-        - name: 'ReleasedIn$year.m3u'
-          query: 'year::201(0|1|2|3|4|5|6|7|8|9)'
+#       - name: 'ReleasedIn$year.m3u'
+#         query: 'year::201(0|1|2|3|4|5|6|7|8|9)'
 
-        - name: 'ReleasedIn$year.m3u'
-          query: 'year::202(0|1|2)'
+#       - name: 'ReleasedIn$year.m3u'
+#         query: 'year::202(0|1|2)'
 
 mpd:
     host: localhost
     port: 6600
+    rating: yes
+    rating_mix: 0.75
 
 match:
     ignored_media: ['Data CD', 'DVD', 'DVD-Video', 'Blu-ray', 'HD-DVD',
@@ -129,6 +203,17 @@ importadded:
 unimported:
     ignore_extensions: jpg png
     ignore_subdirectories: data tmp
+
+ui:
+    color: yes
+    colors:
+        text_success: green
+        text_warning: yellow
+        text_error: red
+        text_highlight: red
+        text_highlight_minor: lightgray
+        action_default: turquoise
+        action: blue
 
 hook:
   hooks:
