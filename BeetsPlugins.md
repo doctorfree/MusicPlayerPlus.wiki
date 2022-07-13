@@ -32,10 +32,16 @@ Beets plugins are installed:
         * `beet describe genre`
         * `beet describe genre albumartist:'Various Artists'`
 
-* [duplicates](duplicates) - adds a new command, `beet duplicates` or `beet dup`
-: finds and lists duplicate tracks or albums in your collection
+* [duplicates](duplicates) - adds a new command, `beet duplicates` or `beet dup`, finds and lists duplicate tracks or albums in your collection
+    * Usage: `beet duplicates [QUERY]`
+    * Examples:
+        * `beet duplicates`
+        * `beet duplicates --help`
+        * `beet duplicates year:2008`
+        * `beet duplicates -k title -k albumartist -k album`
 
 * [edit](edit) - lets you modify music metadata using your favorite text editor
+    * Usage: `beet edit QUERY`
 
 * [fromfilename](fromfilename) - helps to tag albums that are missing tags altogether but where the filenames contain useful information like the artist and title
 
@@ -44,31 +50,64 @@ Beets plugins are installed:
 * [importadded](importadded) - useful when an existing collection is imported and the time when albums and items were added should be preserved
 
 * [info](info) - provides a command that dumps the current tag values for any file format supported by beets
+    * Usage: `beet info [PATH|QUERY]`
+    * Examples:
+        * `beet info /path/to/music.flac`
+        * `beet info beatles`
+        * `beet info -i 'title,mb_artistid' beatles`
 
 * [lyrics](lyrics) - fetches and stores song lyrics from databases on the Web
+    * Usage: `beet lyrics [QUERY]`
+    * Examples:
+        * `beet lyrics`
+        * `beet lyrics magnetic fields`
+        * `beet lyrics magnetic fields absolutely cuckoo`
 
 * [lastgenre](lastgenre) - fetches *tags* from [Last.fm](https://last.fm/) and assigns them as genres to your albums and items
+    * Usage: `beet lastgenre [QUERY]`
 
 * [missing](missing) - adds a new command, `beet missing` or `beet miss`, which finds and lists, for every album in your collection, which or how many tracks are missing
+    * Usage: `beet missing [QUERY]`
+    * Examples:
+        * `beet missing`
+        * `beet missing -a`
+        * `beet missing year:2008`
+        * `beet ls -a -f '$albumartist - $album: $missing'`
 
 * [mbsync](mbsync) - provides the `beet mbsync` command, which lets you fetch metadata from MusicBrainz for albums and tracks that already have MusicBrainz IDs
+    * Usage: `beet mbsync [QUERY]`
+    * Examples:
+        * `beet mbsync --pretend`
 
 * [mpdstats](mpdstats) - collects statistics about your listening habits from [MPD](https://www.musicpd.org/)
+    * Usage: `beet mpdstats`
 
 * [play](play) - allows you to pass the results of a query to a music player in the form of an m3u playlist or paths on the command line
+    * Usage: `beet play [QUERY]`
+    * Examples:
+        * `beet play beatles`
+        * `beet play --args -shuffle`
 
 * [playlist](playlist) - use playlists in m3u format
+    * Examples:
+        * `beet ls playlist:/path/to/someplaylist.m3u`
+        * `beet ls playlist:mycoolplaylist`
 
 * [smartplaylist](smartplaylist) - generates smart playlists in m3u format based on beets queries every time your library changes. This plugin is specifically created to work well with [MPD\'s](https://www.musicpd.org/) playlist functionality.
+    * Examples:
+        * `beet splupdate`
+        * `beet splupdate BeatlesUniverse.m3u MyTravelPlaylist`
 
 * [mpdupdate](mpdupdate) - automatically updates [MPD](https://www.musicpd.org/)\'s index whenever you change your beets library
 
 * [unimported](unimported) - list all files in the library folder which are not listed in the beets library database, including art files
+    * Usage: `beet unimported`
 
 The Beets web plugin is not installed or configured by default. See the next
 section for detailed instructions on installing and configuring the web plugin.
 
 * [web](web) - query, browse, and play your music in browsers that support HTML5 audio
+    * Usage: `beet web [HOSTNAME] [PORT]`
 
 ## Beets web plugin
 
