@@ -13,6 +13,12 @@ related to the MusicPlayerPlus components and use cases. See
 https://beets.readthedocs.io/en/stable/plugins/ for more information
 on Beets plugins.
 
+## Table of Contents
+
+1. [MusicPlayerPlus Beets Plugins](#musicplayerplus-beets-plugins)
+1. [Beets web plugin](#beets-web-plugin)
+1. [Default Beets Configuration](#default-beets-configuration)
+
 ## MusicPlayerPlus Beets Plugins
 
 MusicPlayerPlus installs and configures several Beets plugins during the
@@ -54,7 +60,66 @@ Beets plugins are installed:
 
 * [unimported](unimported) - list all files in the library folder which are not listed in the beets library database, including art files
 
-## Beets Plugin Configuration
+The Beets web plugin is not installed or configured by default. See the next
+section for detailed instructions on installing and configuring the web plugin.
+
+* [web](web) - query, browse, and play your music in browsers that support HTML5 audio
+
+## Beets web plugin
+
+The Beets web plugin provides a graphical user interface to browse, query,
+and play music in a Beets library. It requires the `flask` Python pip module
+and a browser that supports HTML5 audio. See the [web plugin manual](web) for
+greater detail. What follows are the basics of setting up the Beets web plugin.
+
+Install the flask Python pip module:
+
+```
+pip install flask
+```
+
+Add the `web` plugin to the list of enabled plugins in
+`~/.config/beets/config.yaml` and add a `web` configuration in `config.yaml`.
+For example, to use the default web plugin configuration settings but run
+the web plugin server on port 8339 instead of 8337 and bind to all interfaces
+rather than just 127.0.0.1, add the following `web` configuration in
+`~/.config/beets/config.yaml`:
+
+```
+web:
+    # The server hostname. Set this to 0.0.0.0 to bind to all interfaces.
+    # Default: Bind to 127.0.0.1.
+    host: 0.0.0.0
+    # The server port. Default: 8337.
+    port: 8339
+    # The CORS allowed origin (see Cross-Origin Resource Sharing (CORS), below).
+    # Default: CORS is disabled.
+    # cors: no
+    # Support credentials when using CORS (see Cross-Origin Resource Sharing (CORS), below).
+    # Default: CORS_SUPPORTS_CREDENTIALS is disabled.
+    # cors_supports_credentials: no
+    # If true, enable reverse proxy support (see Reverse Proxy Support, below).
+    # Default: false.
+    # reverse_proxy: false
+    # If true, includes paths in item objects. Default: false.
+    # include_paths: false
+    # If true, DELETE and PATCH operations are not allowed. Only GET is permitted.
+    # Default: true.
+    # readonly: true
+```
+
+If you prefer to use the web plugin configuration defaults (bind to 127.0.0.1 with
+port 8337) then no `web` configuration section is necessary in `config.yaml`, just
+add the `web` plugin to the list of enabled plugins.
+
+To start the Beets web plugin server type `beet web`. To override the `host` and
+`port` settings in `config.yaml`, start the Beets web plugin server with
+`beet web [HOSTNAME] [PORT]`. For example, to run a Beets web server on localhost
+only with Beets web server port 8335, run `beet web localhost 8335`.
+To use the Beets web plugin with this example server startup, open a supported
+browser and go to http://localhost:8335/
+
+## Default Beets Configuration
 
 Beets plugins are configured in `~/.config/beets/config.yaml`.
 The default MusicPlayerPlus Beets `config.yaml` illustrates how
@@ -63,6 +128,12 @@ the Beets plugins are configured.
 ```
 directory: ~/Music
 library: ~/.config/beets/musiclibrary.db
+
+# Uncomment if you wish to place secret paths/tokens/credentials in
+# ~/.config/beets/secrets.yaml
+#
+#include:
+#    - secrets.yaml
 
 import:
     copy: no
@@ -94,6 +165,7 @@ plugins:
     - missing
     - mbsync
     - mpdstats
+    - play
     - playlist
     - smartplaylist
     - mpdupdate
@@ -104,6 +176,28 @@ mpdstats:
     port: 6600
     rating: yes
     rating_mix: 0.75
+
+play:
+    # The command used to open the playlist. Default: xdg-open
+    # Insert $args to use the --args feature.
+    #command: mpv $args --playlist
+    command: mpc --quiet $args load 
+    # If set, emit paths relative to this directory. Default: None.
+    #relative_to: ~/Music
+    # When using the -a option, the m3u will contain the paths to each track on
+    # the matched albums. Enable this option to store paths to folders instead.
+    # Default: no.
+    #use_folders: no
+    # Instead of creating a temporary m3u playlist and then opening it, simply
+    # call the command with the paths returned by the query as arguments.
+    # Default: no.
+    raw: yes
+    #  Set the minimum number of files to play which will trigger a warning to
+    # be emitted. If set to no, warning are never issued. Default: 100.
+    #warning_threshold: 100
+    # Set whether or not a UTF-8 Byte Order Mark should be emitted into the m3u
+    # file. If you’re using foobar2000 or Winamp, this is needed. Default: no.
+    #bom: no
 
 playlist:
   auto: yes
@@ -227,4 +321,5 @@ hook:
       command: /usr/share/musicplayerplus/scripts/beet_log.sh Import begin
     - event: import
       command: /usr/share/musicplayerplus/scripts/beet_log.sh Import end
+
 ```
