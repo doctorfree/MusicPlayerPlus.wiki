@@ -19,6 +19,8 @@ MusicPlayerPlus installs and configures several Beets plugins during the
 post-installation initialization performed by `mpcinit`. The following
 Beets plugins are installed:
 
+* [describe](describe) - attempts to give you the full picture on a single attribute of your library item
+
 * [duplicates](duplicates) - adds a new command, `beet duplicates` or `beet dup`
 : finds and lists duplicate tracks or albums in your collection
 
@@ -41,6 +43,8 @@ Beets plugins are installed:
 * [mbsync](mbsync) - provides the `beet mbsync` command, which lets you fetch metadata from MusicBrainz for albums and tracks that already have MusicBrainz IDs
 
 * [mpdstats](mpdstats) - collects statistics about your listening habits from [MPD](https://www.musicpd.org/)
+
+* [playlist](playlist) - use playlists in m3u format
 
 * [smartplaylist](smartplaylist) - generates smart playlists in m3u format based on beets queries every time your library changes. This plugin is specifically created to work well with [MPD\'s](https://www.musicpd.org/) playlist functionality.
 
