@@ -26,6 +26,11 @@ post-installation initialization performed by `mpcinit`. The following
 Beets plugins are installed:
 
 * [describe](describe) - attempts to give you the full picture on a single attribute of your library item
+    * Usage: `beet describe field_name`
+    * Examples:
+        * `beet describe bpm`
+        * `beet describe genre`
+        * `beet describe genre albumartist:'Various Artists'`
 
 * [duplicates](duplicates) - adds a new command, `beet duplicates` or `beet dup`
 : finds and lists duplicate tracks or albums in your collection
