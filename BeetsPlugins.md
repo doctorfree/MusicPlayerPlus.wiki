@@ -44,6 +44,8 @@ Beets plugins are installed:
 
 * [mpdstats](mpdstats) - collects statistics about your listening habits from [MPD](https://www.musicpd.org/)
 
+* [play](play) - allows you to pass the results of a query to a music player in the form of an m3u playlist or paths on the command line
+
 * [playlist](playlist) - use playlists in m3u format
 
 * [smartplaylist](smartplaylist) - generates smart playlists in m3u format based on beets queries every time your library changes. This plugin is specifically created to work well with [MPD\'s](https://www.musicpd.org/) playlist functionality.
