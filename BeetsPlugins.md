@@ -103,6 +103,18 @@ Beets plugins are installed:
 * [unimported](unimported) - list all files in the library folder which are not listed in the beets library database, including art files
     * Usage: `beet unimported`
 
+* [xtractor](xtractor) - obtain low and high level musical information from your songs
+    * Usage: `beet xtractor [options] [QUERY...]`
+    * Examples:
+        * `beet xtractor --force donovan`
+        * `beet xtractor -dry-run beatles`
+
+* [yearfixer](yearfixer) - finds the original_year for each of your songs by querying the MusicBrainz database and finding the first release date that is associated with it.
+    * Usage: `beet yearfixer [--force] [QUERY...]`
+    * Examples:
+        * `beet yearfixer donovan`
+        * `beet yearfixer -f beatles`
+
 The Beets web plugin is not installed or configured by default. See the next
 section for detailed instructions on installing and configuring the web plugin.
 
