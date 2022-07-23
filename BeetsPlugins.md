@@ -43,6 +43,14 @@ Beets plugins are installed:
 * [edit](edit) - lets you modify music metadata using your favorite text editor
     * Usage: `beet edit QUERY`
 
+* [fetchart](fetchart) -  retrieves album art images from various sources on the Web and stores them as image files
+    * Usage: `beet fetchart [OPTIONS] [QUERY]`
+    * Examples:
+        # Display missing album art for media matching 'beatles'
+        * `beet fetchart -q beatles`
+        # Fetch missing album art for media matching 'beatles'
+        * `beet fetchart beatles`
+
 * [fromfilename](fromfilename) - helps to tag albums that are missing tags altogether but where the filenames contain useful information like the artist and title
 
 * [hook](hook) - lets you run commands in response to events
