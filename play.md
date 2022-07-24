@@ -5,6 +5,15 @@ player in the form of an m3u playlist or paths on the command line.
 
 ## Command Line Usage
 
+**[NOTE:]** MusicPlayerPlus has configured the Beets play plugin
+to use the command `/usr/share/musicplayerplus/scripts/mpcplay.sh`
+to play media with this plugin. This script clears the MPD queue,
+adds any songs matching the query to the queue, and plays the MPD queue.
+In addition, two arguments are supported: `--shuffle` and `--debug`.
+These additional arguments are passed using the `--args` feature.
+For example, to play all media matching the string "blue" and shuffle
+the order of play, issue the command `beet play --args --shuffle blue`.
+
 To use the `play` plugin, enable it in your configuration (see
 `using-plugins`{.interpreted-text role="ref"}). Then use it by invoking
 the `beet play` command with a query. The command will create a
