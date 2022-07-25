@@ -14,6 +14,13 @@ These additional arguments are passed using the `--args` feature.
 For example, to play all media matching the string "blue" and shuffle
 the order of play, issue the command `beet play --args --shuffle blue`.
 
+Example usage:
+
+* `beet play velvet`
+* `beet play playlist:1970s`
+* `beet play --args --shuffle playlist:1990s`
+* `beet play --args "--debug --shuffle" green eyes`
+
 To use the `play` plugin, enable it in your configuration (see
 `using-plugins`{.interpreted-text role="ref"}). Then use it by invoking
 the `beet play` command with a query. The command will create a
