@@ -1,17 +1,30 @@
-# Initialization
+# MusicPlayerPlus Initialization Times
 
-Test MusicPlayerPlus initialization runs and resulting times
+Test MusicPlayerPlus initialization runs and resulting times.
+
+Commands performed after a fresh install and library creation:
+
+- `mppinit`
+- `mppinit import`
+- `mppinit metadata` or `mppinit -a metadata`
 
 ## Fedora Linux 35 with 10GB library
 
-### SYSTEM
+### Summary
+
+- 10GB library with 700 tracks
+- 10 minute import
+- 40 minute extraction
+- Approximate 1 hour initialization
+
+### System
 
 - **OS**: Fedora Linux 35 (Workstation Edition)
 - **CPU**: Intel i7-7700K (8) @ 4.500GHz
 - **GPU**: AMD ATI Radeon RX 470/480/570/570X/580/58
 - **Memory**: 872MiB / 11909MiB
 
-### LIBRARY
+### Library
 
 **Total size**: 9.5 GiB
 
