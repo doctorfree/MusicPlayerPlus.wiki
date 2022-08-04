@@ -14,8 +14,8 @@ Commands performed after a fresh install and library creation:
 
 - 10GB library with 700 tracks
 - 10 minute import
-- 40 minute extraction
-- Approximate 1 hour initialization
+- 40 minute extraction or 20 minute retrieval
+- Approximate 1 hour initialization or 1/2 hour using AcousticBrainz
 
 ### System
 
@@ -39,3 +39,10 @@ Commands performed after a fresh install and library creation:
 - **Import**:              0 days 00 hr 11 min 26 sec
 - **Genre retrieval**:     0 days 00 hr 02 min 21 sec
 - **Acoustic extraction**: 0 days 00 hr 39 min 27 sec
+
+Using AcousticBrainz rather than computing acoustic analysis with Essentia:
+
+- **Duplicates**:         0 days 00 hr 04 min 23 sec
+- **Import**:             0 days 00 hr 08 min 38 sec
+- **Genre retrieval**:    0 days 00 hr 02 min 23 sec
+- **Acoustic retrieval**: 0 days 00 hr 16 min 04 sec
