@@ -5,6 +5,7 @@ Welcome to the MusicPlayerPlus wiki.
 - [MusicPlayerPlus Introduction](https://github.com/doctorfree/MusicPlayerPlus/wiki/Introduction) : An introduction to the commands included in MusicPlayerPlus and their usage
 - [MusicPlayerPlus Initialization](https://github.com/doctorfree/MusicPlayerPlus/wiki/Initialization) : Test results for Beets imports and acoustic extraction times
 - [MusicPlayerPlus Beets Plugins](BeetsPlugins) : An introduction to the Beets plugins included in MusicPlayerPlus and their usage
+- [Streaming MusicPlayerPlus](Streaming) : A guide on setting up a music streaming server with mStream or MPD
 - [Anatomy of an ASCIImatics Script](Asciimatics-Anatomy) : An annotated description of an example ASCIImatics animation script with code fragments and flow examination (for developers)
 
 ## Man Pages
