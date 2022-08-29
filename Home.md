@@ -11,7 +11,17 @@ Welcome to the MusicPlayerPlus wiki.
 ## Man Pages
 
 - [alsa_conf(1)](alsa_conf.1) : ALSA configuration
+- [artist_to_albumartist(1)](artist_to_albumartist.1) : Copies Artist tag to AlbumArtist tag for given mp3/ogg/flac files
+- [bandcamp-dl(1)](bandcamp-dl.1) : Download tracks and albums in a Bandcamp collection
+- [beet(1)](beet.1) : Command-line interface to beets
+- [beetsconfig(5)](beetsconfig.5) : Beets media library management system configuration
+- [blissify(1)](blissify.1) : Analyze and make smart playlists from an MPD music database.
+- [create_playlist(1)](create_playlist.1) : Create a playlist of songs matching a Beets query
 - [fzmp(1)](fzmp.1) : MusicPlayerPlus Fuzzy Finder using `fzf`
+- [listyt(1)](listyt.1) : List YouTube video titles and urls
+- [mppcover(1)](mppcover.1) : Display the album cover for the currently playing song
+- [mppdl(1)](mppdl.1) : Download audio tracks from Bandcamp, Soundcloud, or a URL
+- [mppinit(1)](mppinit.1) : Performs one-time MusicPlayerPlus initialization
 - [mppjulia(1)](mppjulia.1) : asciimatics animation of a Julia Set
 - [mpprocks(1)](mpprocks.1) : asciimatics animation of MusicPlayerPlus intro
 - [mppplasma(1)](mppplasma.1) : asciimatics animation with Plasma effect
@@ -23,6 +33,7 @@ Welcome to the MusicPlayerPlus wiki.
 - [mpplus(1)](mpplus.1) : Primary MusicPlayerPlus user interface
 - [mppsplash-tmux(1)](mppsplash-tmux.1) : MusicPlayerPlus asciimatics animations in a tmux session
 - [mppsplash(1)](mppsplash.1) : MusicPlayerPlus asciimatics animations
+- [scdl(1)](scdl.1) : Download tracks and albums from a Soundcloud account favorites
 
 ## Videos
 

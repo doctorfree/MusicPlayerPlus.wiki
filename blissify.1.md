@@ -1,5 +1,5 @@
 ## NAME
-blissify = Analyze and make smart playlists from an MPD music database.
+blissify - Analyze and make smart playlists from an MPD music database.
 
 ## SYNOPSIS
 **blissify** [SUBCOMMAND] [FLAGS]
