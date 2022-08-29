@@ -1,4 +1,4 @@
-# FromFilename Plugin
+## FromFilename Plugin
 
 The `fromfilename` plugin helps to tag albums that are missing tags
 altogether but where the filenames contain useful information like the

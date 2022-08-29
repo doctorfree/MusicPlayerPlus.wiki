@@ -1,4 +1,4 @@
-# Xtractor (Beets Plugin)
+## Xtractor (Beets Plugin)
 
 The *beets-xtractor* plugin lets you, through the use of the [Essentia](https://essentia.upf.edu/index.html) extractors,
 to obtain low and high level musical information from your songs.

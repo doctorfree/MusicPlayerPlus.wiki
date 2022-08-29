@@ -1,4 +1,4 @@
-# Missing Plugin
+## Missing Plugin
 
 This plugin adds a new command, `missing` or `miss`, which finds and
 lists, for every album in your collection, which or how many tracks are

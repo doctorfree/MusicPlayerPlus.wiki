@@ -1,4 +1,4 @@
-# ImportAdded Plugin
+## ImportAdded Plugin
 
 The `importadded` plugin is useful when an existing collection is
 imported and the time when albums and items were added should be

@@ -1,4 +1,4 @@
-# Web Plugin
+## Web Plugin
 
 The `web` plugin is a very basic alternative interface to beets that
 supplements the CLI. It can\'t do much right now, and the interface is a

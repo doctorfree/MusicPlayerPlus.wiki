@@ -1,4 +1,4 @@
-# Smart Playlist Plugin
+## Smart Playlist Plugin
 
 `smartplaylist` is a plugin to generate smart playlists in m3u format
 based on beets queries every time your library changes. This plugin is

@@ -1,4 +1,4 @@
-# Streaming music with MusicPlayerPlus
+## Streaming music with MusicPlayerPlus
 
 There are a number of different ways to stream music on Linux. Two will
 be described here - streaming with the Music Player Daemon (MPD), and

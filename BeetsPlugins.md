@@ -1,4 +1,4 @@
-# Beets Plugins Introduction
+## Beets Plugins Introduction
 
 MusicPlayerPlus installs and configures the
 [Beets media library management system](https://beets.io/).
@@ -22,7 +22,7 @@ on Beets plugins.
 ## MusicPlayerPlus Beets Plugins
 
 MusicPlayerPlus installs and configures several Beets plugins during the
-post-installation initialization performed by `mpcinit`. The following
+post-installation initialization performed by `mppinit`. The following
 Beets plugins are installed:
 
 * [describe](describe) - attempts to give you the full picture on a single attribute of your library item

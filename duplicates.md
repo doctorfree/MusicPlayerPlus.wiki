@@ -1,4 +1,4 @@
-# Duplicates Plugin
+## Duplicates Plugin
 
 This plugin adds a new command, `duplicates` or `dup`, which finds and
 lists duplicate tracks or albums in your collection.

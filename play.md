@@ -1,4 +1,4 @@
-# Play Plugin
+## Play Plugin
 
 The `play` plugin allows you to pass the results of a query to a music
 player in the form of an m3u playlist or paths on the command line.

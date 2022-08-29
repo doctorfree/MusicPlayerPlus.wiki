@@ -1,4 +1,4 @@
-# MPDUpdate Plugin
+## MPDUpdate Plugin
 
 `mpdupdate` is a very simple plugin for beets that lets you
 automatically update [MPD](https://www.musicpd.org/)\'s index whenever

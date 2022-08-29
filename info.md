@@ -1,4 +1,4 @@
-# Info Plugin
+## Info Plugin
 
 The `info` plugin provides a command that dumps the current tag values
 for any file format supported by beets. It works like a supercharged

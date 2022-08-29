@@ -1,4 +1,4 @@
-# LastGenre Plugin
+## LastGenre Plugin
 
 The `lastgenre` plugin fetches *tags* from [Last.fm](https://last.fm/)
 and assigns them as genres to your albums and items.

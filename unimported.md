@@ -1,4 +1,4 @@
-# Unimported Plugin
+## Unimported Plugin
 
 The `unimported` plugin allows one to list all files in the library
 folder which are not listed in the beets library database, including art

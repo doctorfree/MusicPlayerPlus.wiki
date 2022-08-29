@@ -1,4 +1,4 @@
-# MBSync Plugin
+## MBSync Plugin
 
 This plugin provides the `mbsync` command, which lets you fetch metadata
 from MusicBrainz for albums and tracks that already have MusicBrainz

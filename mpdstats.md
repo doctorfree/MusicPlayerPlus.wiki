@@ -1,4 +1,4 @@
-# MPDStats Plugin
+## MPDStats Plugin
 
 `mpdstats` is a plugin for beets that collects statistics about your
 listening habits from [MPD](https://www.musicpd.org/). It collects the

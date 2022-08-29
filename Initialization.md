@@ -1,4 +1,4 @@
-# MusicPlayerPlus Initialization Times
+## MusicPlayerPlus Initialization Times
 
 Test MusicPlayerPlus initialization runs and resulting times.
 

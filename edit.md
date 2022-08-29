@@ -1,4 +1,4 @@
-# Edit Plugin
+## Edit Plugin
 
 The `edit` plugin lets you modify music metadata using your favorite
 text editor.

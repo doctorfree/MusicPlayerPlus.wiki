@@ -1,4 +1,4 @@
-# Describe (Beets Plugin)
+## Describe (Beets Plugin)
 
 The *beets-describe* plugin attempts to give you the full picture on a single attribute of your library item.
 

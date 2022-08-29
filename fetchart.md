@@ -1,4 +1,4 @@
-# FetchArt Plugin
+## FetchArt Plugin
 
 The `fetchart` plugin retrieves album art images from various sources on the
 Web and stores them as image files.
@@ -6,7 +6,7 @@ Web and stores them as image files.
 To use the `fetchart` plugin, first enable it in your configuration (see
 :ref:`using-plugins`). Then, install the `requests` library by typing::
 
-**[NOTE:]** The requests library was automatically installed by `mpcinit`
+**[NOTE:]** The requests library was automatically installed by `mppinit`
 
 ```
 pip install requests

@@ -1,4 +1,4 @@
-# Lyrics Plugin
+## Lyrics Plugin
 
 The `lyrics` plugin fetches and stores song lyrics from databases on the
 Web. Namely, the current version of the plugin uses

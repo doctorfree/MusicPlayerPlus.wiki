@@ -1,4 +1,4 @@
-# Anatomy of an ASCIImatics Script
+## Anatomy of an ASCIImatics Script
 This document examines the design, structure, features, and coding of
 a scripted [ASCIImatics](https://github.com/peterbrittain/asciimatics)
 animation. As an example we use the `asciimpplus` command from the

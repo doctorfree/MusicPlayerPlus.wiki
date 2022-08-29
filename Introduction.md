@@ -1,4 +1,4 @@
-# MusicPlayerPlus Introduction
+## MusicPlayerPlus Introduction
 
 [https://github.com/doctorfree/MusicPlayerPlus/mpcplus Mpcplus] is an mpd
 client (compatible with [https://mopidy.com/ mopidy]) with a UI very similar
@@ -83,7 +83,7 @@ For inspiration, see the following resources:
 
 The sample mpcplus configuration and bindings files can be used to
 initialize a user's mpcplus client configuration by executing the
-`mpcinit` command.
+`mppinit` command.
 
 ## Usage
 

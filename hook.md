@@ -1,4 +1,4 @@
-# Hook Plugin
+## Hook Plugin
 
 Internally, beets uses *events* to tell plugins when something happens.
 For example, one event fires when the importer finishes processes a

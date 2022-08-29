@@ -15,7 +15,7 @@ Welcome to the MusicPlayerPlus wiki.
 - [mppjulia(1)](mppjulia.1) : asciimatics animation of a Julia Set
 - [mpprocks(1)](mpprocks.1) : asciimatics animation of MusicPlayerPlus intro
 - [mppplasma(1)](mppplasma.1) : asciimatics animation with Plasma effect
-- [mpcinit(1)](mpcinit.1) : MusicPlayerPlus initialization
+- [mppinit(1)](mppinit.1) : MusicPlayerPlus initialization
 - [mpcplus-tmux(1)](mpcplus-tmux.1) : MusicPlayerPlus in a tmux session
 - [mpcplus(1)](mpcplus.1) : MusicPlayerPlus MPD client
 - [mpcpluskeys(1)](mpcpluskeys.1) : Cheat sheet for `mpcplus` MPD client navigation
