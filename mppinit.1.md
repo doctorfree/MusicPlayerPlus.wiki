@@ -2,24 +2,26 @@
 mppinit - performs one-time MusicPlayerPlus initialization
 
 ## SYNOPSIS
-**mppinit** [-a] [-b] [-d] [-e] [-o] [-q] [-r] [-U] [-y] [-u] [bandcamp|import|kitty|metadata|mopidy|mpd|navidrome|soundcloud|sync|yams]
+**mppinit** [-a] [-b] [-d] [-e] [-l music_dir] [-o] [-q] [-r] [-U] [-y] [-u] [bandcamp | import | kitty | metadata | mopidy | mpd | navidrome | soundcloud | sync | yams]
 
 ## DESCRIPTION
 The *mppinit* command copies and configures default MusicPlayerPlus
 configuration files in `$HOME/.config/` and installs required Python
-modules if not already installed.
+modules if not already installed. Some effort is made to identify the
+music library location (default: $HOME/Music/). The music library location
+can be specified on the command line with `mppinit -l /path/to/library`.
 
 Invoked with the `bandcamp` argument, *mppinit bandcamp* downloads the
 albums in your Bandcamp collections. A valid Bandcamp username must be
 configured in `$HOME/.config/calliope/calliope.conf`. The Bandcamp albums
-are downloaded to the `music_directory` folder configured in
-`$HOME/.config/mpd/mpd.conf` in a `Bandcamp` sub-folder.
+are downloaded to the `MUSIC_DIR` folder configured in
+`$HOME/.config/mpprc` in a `Bandcamp` sub-folder.
 
 Invoked with the `soundcloud` argument, *mppinit soundcloud* downloads the
 favorites in your Soundcloud account. A valid Soundcloud user slug must be
 provided at the prompt. The Soundcloud favorites are downloaded to the
-`music_directory` folder configured in `$HOME/.config/mpd/mpd.conf` in a
-`Soundcloud` sub-folder.
+`MUSIC_DIR` folder configured in `$HOME/.config/mpprc`
+in a `Soundcloud` sub-folder.
 
 Invoked with the `import` argument, *mppinit import* imports the music
 library to the Beets media management system.
@@ -46,8 +48,8 @@ Navidrome music server and streamer. The Navidrome user system service
 is activated. To install a specified version of Navidrome, use the command
 `mppinit navidrome <version>`.
 
-Invoked with the `sync` argument, *mppinit sync* synchronizes the music
-library location across all configuration files.
+Invoked with the `sync` argument, *mppinit sync* synchronizes
+MusicPlayerPlus configuration across all configuration files.
 
 ## COMMAND LINE OPTIONS
 
@@ -62,6 +64,9 @@ library location across all configuration files.
 
 **-e**
 : indicates use Essentia to analyze audio information
+
+**-l music_dir**
+: specifies the location of the music library
 
 **-o**
 : indicates overwrite any pre-existing configuration
@@ -97,7 +102,7 @@ library location across all configuration files.
 : Installs, configures, and activates Navidrome music server/streamer
 
 **sync**
-: synchronizes the music library location across configs
+: synchronizes MusicPlayerPlus configuration across configs
 
 *mppinit* must be performed before a *sync*, *kitty*, *metadata*, *mopidy*, *mpd*, *navidrome*, *bandcamp*, *soundcloud*, or *import*
 
