@@ -7,6 +7,7 @@ Welcome to the MusicPlayerPlus wiki.
 - [MusicPlayerPlus Beets Plugins](BeetsPlugins) : An introduction to the Beets plugins included in MusicPlayerPlus and their usage
 - [Streaming MusicPlayerPlus](Streaming) : A guide on setting up a music streaming server with mStream or MPD
 - [Anatomy of an ASCIImatics Script](Asciimatics-Anatomy) : An annotated description of an example ASCIImatics animation script with code fragments and flow examination (for developers)
+- [MusicPlayerPlus Code Count Report](Code_Count_Report) : See how MusicPlayerPlus represents over $6.6 Million in development cost!
 
 ## Man Pages
 
