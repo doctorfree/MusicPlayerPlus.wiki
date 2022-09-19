@@ -11,6 +11,7 @@ Welcome to the MusicPlayerPlus wiki.
 
 ## Man Pages
 
+- [alsa-capabilities(1)](alsa-capabilities.1) : list alsa audio output interfaces and their capabilities
 - [alsa_conf(1)](alsa_conf.1) : ALSA configuration
 - [artist_to_albumartist(1)](artist_to_albumartist.1) : Copies Artist tag to AlbumArtist tag for given mp3/ogg/flac files
 - [bandcamp-dl(1)](bandcamp-dl.1) : Download tracks and albums in a Bandcamp collection
@@ -34,6 +35,8 @@ Welcome to the MusicPlayerPlus wiki.
 - [mpplus(1)](mpplus.1) : Primary MusicPlayerPlus user interface
 - [mppsplash-tmux(1)](mppsplash-tmux.1) : MusicPlayerPlus asciimatics animations in a tmux session
 - [mppsplash(1)](mppsplash.1) : MusicPlayerPlus asciimatics animations
+- [mpd-configure(1)](mpd-configure.1) : create a configuration file for MPD, optimised for bit perfect playback
+- [mpd-monitor(1)](mpd-monitor.1) : display info on MPD currently playing song
 - [scdl(1)](scdl.1) : Download tracks and albums from a Soundcloud account favorites
 
 ## Videos
