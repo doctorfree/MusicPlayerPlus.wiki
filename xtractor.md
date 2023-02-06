@@ -148,6 +148,7 @@ Essentia is an open-source C++ library with Python bindings for audio analysis a
 
 
 ## References
+- [Essentia: An Audio Analysis Library for Music Information Retrieval](Essentia_An_Audio_Analysis_Library_for_M.pdf) (PDF)
 - [Essentia](https://essentia.upf.edu/index.html)
 - [SVM Models](https://essentia.upf.edu/svm_models/)
 - [Essentia Licensing](https://essentia.upf.edu/licensing_information.html)
