@@ -1,4 +1,8 @@
-Welcome to the MusicPlayerPlus wiki.
+<div align="center">
+  <img src="img/musicplayerplus.png" style="width:800px;height:140px;">
+</div>
+
+Welcome to the MusicPlayerPlus Wiki
 
 ## Pages
 
