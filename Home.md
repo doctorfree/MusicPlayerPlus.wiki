@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="img/musicplayerplus.png" style="width:800px;height:140px;">
+  <img src="img/mpplus.png" style="width:882px;height:330px;">
 </div>
 
 Welcome to the MusicPlayerPlus Wiki
